@@ -508,7 +508,10 @@
         const exactCode = records.filter(r => key(r.employee_code) === q);
         const legacyDevice = exactCode.length ? [] : records.filter(r => r.att_system_id && deviceKey(r.att_system_id) === deviceKey(q));
         let direct = exactCode.length ? exactCode : legacyDevice;
-        if (!direct.length && /^\d{3}$/.test(q) && VERIFIED_EMPLOYEE_ALIASES[q]) {
+        if (!direct.length && /^\d{3}$/.test(q)) {
+          // Employees hired after the verified list (e.g. 021) use the same
+          // rule: the three digits must match exactly one EMP-nnn code.
+          const expectedCode = VERIFIED_EMPLOYEE_ALIASES[q] || `emp-${q}`;
           // Inspect the complete loaded dataset, not just the selected month.
           // A future code with the same suffix must make the short form fail
           // closed instead of silently returning the wrong employee.
@@ -516,8 +519,8 @@
             .map(r => key(r.employee_code))
             .filter(code => code && numericSuffix(code) === q))];
           if (suffixCodes.length > 1) return { records: [], ambiguous: true };
-          if (suffixCodes.length === 1 && suffixCodes[0] === VERIFIED_EMPLOYEE_ALIASES[q]) {
-            direct = records.filter(r => key(r.employee_code) === VERIFIED_EMPLOYEE_ALIASES[q]);
+          if (suffixCodes.length === 1 && suffixCodes[0] === expectedCode) {
+            direct = records.filter(r => key(r.employee_code) === expectedCode);
           }
         }
         const matches = direct.length ? direct : records.filter(r => key(r.name).includes(q));
