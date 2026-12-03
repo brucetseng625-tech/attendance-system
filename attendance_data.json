@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-03T00:39:28.296165Z",
+  "exported_at": "2026-12-03T00:45:22.421258Z",
   "metadata": {
     "export_range": "2026-09-01 ~ 2026-12-02",
     "total_count": 765,
     "field_scope": "approved_minimal_attendance_portal",
-    "published_at": "2026-12-03T00:39:29.286561Z",
-    "records_sha256": "23113fa9728c7265678c511d63066f66ab403063e8c5dc71bd4e279e828026a4",
+    "published_at": "2026-12-03T00:45:23.183678Z",
+    "records_sha256": "3435c1c61d6b4686e6a1c4308ad654f2d17744d9ddee11afc0024923572a25ec",
     "status_labels": {
       "child_marriage_leave": {
         "zh-TW": "子女結婚假",
@@ -7873,12 +7873,12 @@
       "employee_code": "EMP-006",
       "name": "Chu Thị Thúy Quỳnh",
       "date": "2026-11-27",
-      "check_in": "07:31:00",
+      "check_in": "07:30:00",
       "lunch_out": "11:34:00",
       "lunch_in": "12:59:00",
       "check_out": "17:00:00",
-      "work_hours": 7.98,
-      "status": "late"
+      "work_hours": 8.0,
+      "status": "normal"
     },
     {
       "employee_code": "EMP-008",
