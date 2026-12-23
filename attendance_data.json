@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-23T06:45:53.383392Z",
+  "exported_at": "2026-12-23T06:58:44.297375Z",
   "metadata": {
     "export_range": "2026-09-01 ~ 2026-12-22",
     "total_count": 963,
     "field_scope": "approved_minimal_attendance_portal",
-    "published_at": "2026-12-23T06:45:54.301353Z",
-    "records_sha256": "82a95fa96d26c4cae6205940003b8aa6acc07fa9859622e708bc9d62ee4498fb",
+    "published_at": "2026-12-23T06:58:45.191276Z",
+    "records_sha256": "ae5ed47fea7054e43a79f6538f1f18a9e1ebc342a84e2a0874dec7b04c51df5b",
     "status_labels": {
       "child_marriage_leave": {
         "zh-TW": "子女結婚假",
@@ -9308,7 +9308,7 @@
       "lunch_in": null,
       "check_out": null,
       "work_hours": 0.0,
-      "status": "unpaid_leave"
+      "status": "annual_leave"
     },
     {
       "employee_code": "EMP-005",
@@ -9429,7 +9429,7 @@
       "lunch_in": null,
       "check_out": null,
       "work_hours": 0.0,
-      "status": "unpaid_leave"
+      "status": "annual_leave"
     },
     {
       "employee_code": "EMP-005",
@@ -9671,7 +9671,7 @@
       "lunch_in": null,
       "check_out": null,
       "work_hours": 0.0,
-      "status": "unpaid_leave"
+      "status": "annual_leave"
     },
     {
       "employee_code": "EMP-005",
@@ -10606,7 +10606,7 @@
       "lunch_in": "12:58:00",
       "check_out": "17:01:00",
       "work_hours": 4.02,
-      "status": "unpaid_leave"
+      "status": "annual_leave"
     }
   ],
   "total": 963
