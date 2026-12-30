@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-30T07:18:21.763542Z",
+  "exported_at": "2026-12-30T07:30:06.826282Z",
   "metadata": {
     "export_range": "2026-09-01 ~ 2026-12-29",
     "total_count": 1029,
     "field_scope": "approved_minimal_attendance_portal",
-    "published_at": "2026-12-30T07:18:22.741903Z",
-    "records_sha256": "5f1e0cfa17217e6d9bed790643700c483507312df9344451c6513a73f084d6ab",
+    "published_at": "2026-12-30T07:30:07.696178Z",
+    "records_sha256": "7daa8ccd2466208e89c47446e4446445adef04e3e4de6d769ae9f8359341f63b",
     "status_labels": {
       "child_marriage_leave": {
         "zh-TW": "子女結婚假",
@@ -9259,12 +9259,12 @@
       "employee_code": "EMP-018",
       "name": "Kiều Thị Tuyết",
       "date": "2026-12-09",
-      "check_in": "07:31:00",
+      "check_in": "07:30:00",
       "lunch_out": "11:30:00",
       "lunch_in": "13:00:00",
       "check_out": "17:00:00",
-      "work_hours": 7.98,
-      "status": "late"
+      "work_hours": 8.0,
+      "status": "normal"
     },
     {
       "employee_code": "EMP-021",
