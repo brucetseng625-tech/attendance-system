@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-30T07:30:06.826282Z",
+  "exported_at": "2026-12-30T07:50:59.533427Z",
   "metadata": {
     "export_range": "2026-09-01 ~ 2026-12-29",
     "total_count": 1029,
     "field_scope": "approved_minimal_attendance_portal",
-    "published_at": "2026-12-30T07:30:07.696178Z",
-    "records_sha256": "7daa8ccd2466208e89c47446e4446445adef04e3e4de6d769ae9f8359341f63b",
+    "published_at": "2026-12-30T07:51:00.363014Z",
+    "records_sha256": "132076e525f8bdb4127a45a32fb9b02de29b3dc1f7a4b3a5cd79c78896edfcb5",
     "status_labels": {
       "child_marriage_leave": {
         "zh-TW": "子女結婚假",
@@ -10810,12 +10810,12 @@
       "employee_code": "EMP-013",
       "name": "Lê Thị Thủy",
       "date": "2026-12-24",
-      "check_in": "07:31:00",
+      "check_in": "07:30:00",
       "lunch_out": "11:30:00",
       "lunch_in": "12:52:00",
       "check_out": "17:00:00",
-      "work_hours": 7.98,
-      "status": "late"
+      "work_hours": 8.0,
+      "status": "normal"
     },
     {
       "employee_code": "EMP-016",
