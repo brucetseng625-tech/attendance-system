@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "exported_at": "2026-12-29T02:06:21.156379Z",
+  "exported_at": "2026-12-30T07:18:21.763542Z",
   "metadata": {
-    "export_range": "2026-09-01 ~ 2026-12-28",
-    "total_count": 1018,
+    "export_range": "2026-09-01 ~ 2026-12-29",
+    "total_count": 1029,
     "field_scope": "approved_minimal_attendance_portal",
-    "published_at": "2026-12-29T02:06:22.204498Z",
-    "records_sha256": "1160af9ee7bd4c68402dc3d3b9d710d96fe5de3da577b5aa662561435971e918",
+    "published_at": "2026-12-30T07:18:22.741903Z",
+    "records_sha256": "5f1e0cfa17217e6d9bed790643700c483507312df9344451c6513a73f084d6ab",
     "status_labels": {
       "child_marriage_leave": {
         "zh-TW": "子女結婚假",
@@ -9259,12 +9259,12 @@
       "employee_code": "EMP-018",
       "name": "Kiều Thị Tuyết",
       "date": "2026-12-09",
-      "check_in": "07:30:00",
+      "check_in": "07:31:00",
       "lunch_out": "11:30:00",
       "lunch_in": "13:00:00",
       "check_out": "17:00:00",
-      "work_hours": 8.0,
-      "status": "normal"
+      "work_hours": 7.98,
+      "status": "late"
     },
     {
       "employee_code": "EMP-021",
@@ -10810,12 +10810,12 @@
       "employee_code": "EMP-013",
       "name": "Lê Thị Thủy",
       "date": "2026-12-24",
-      "check_in": "07:30:00",
+      "check_in": "07:31:00",
       "lunch_out": "11:30:00",
       "lunch_in": "12:52:00",
       "check_out": "17:00:00",
-      "work_hours": 8.0,
-      "status": "normal"
+      "work_hours": 7.98,
+      "status": "late"
     },
     {
       "employee_code": "EMP-016",
@@ -11212,7 +11212,128 @@
       "check_out": "17:04:00",
       "work_hours": 8.08,
       "status": "normal"
+    },
+    {
+      "employee_code": "EMP-001",
+      "name": "Phan Thị Hải",
+      "date": "2026-12-29",
+      "check_in": "07:30:00",
+      "lunch_out": "11:35:00",
+      "lunch_in": "12:58:00",
+      "check_out": "17:06:00",
+      "work_hours": 8.1,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-003",
+      "name": "Trần Thị Ly",
+      "date": "2026-12-29",
+      "check_in": "07:29:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": "12:58:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.02,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-004",
+      "name": "Lê Thị Mai",
+      "date": "2026-12-29",
+      "check_in": "07:25:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": "13:00:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.08,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-005",
+      "name": "Hoàng Thị Thảo",
+      "date": "2026-12-29",
+      "check_in": "07:27:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": null,
+      "check_out": null,
+      "work_hours": 4.05,
+      "status": "annual_leave"
+    },
+    {
+      "employee_code": "EMP-006",
+      "name": "Chu Thị Thúy Quỳnh",
+      "date": "2026-12-29",
+      "check_in": null,
+      "lunch_out": null,
+      "lunch_in": null,
+      "check_out": null,
+      "work_hours": 0.0,
+      "status": "absent"
+    },
+    {
+      "employee_code": "EMP-008",
+      "name": "Phùng Văn Tuyền",
+      "date": "2026-12-29",
+      "check_in": "07:26:00",
+      "lunch_out": "11:42:00",
+      "lunch_in": "12:56:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.07,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-009",
+      "name": "Hoàng Thị Chất",
+      "date": "2026-12-29",
+      "check_in": "07:26:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": "12:35:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.07,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-013",
+      "name": "Lê Thị Thủy",
+      "date": "2026-12-29",
+      "check_in": "07:29:00",
+      "lunch_out": "11:34:00",
+      "lunch_in": "12:59:00",
+      "check_out": "17:02:00",
+      "work_hours": 8.05,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-016",
+      "name": "Trịnh Thị Mai Chang",
+      "date": "2026-12-29",
+      "check_in": "07:28:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": "12:36:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.03,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-018",
+      "name": "Kiều Thị Tuyết",
+      "date": "2026-12-29",
+      "check_in": "07:29:00",
+      "lunch_out": "11:30:00",
+      "lunch_in": "12:35:00",
+      "check_out": "17:00:00",
+      "work_hours": 8.02,
+      "status": "normal"
+    },
+    {
+      "employee_code": "EMP-021",
+      "name": "Hoàng Thị Thu Thủy",
+      "date": "2026-12-29",
+      "check_in": "07:24:00",
+      "lunch_out": "11:34:00",
+      "lunch_in": "12:36:00",
+      "check_out": "17:02:00",
+      "work_hours": 8.13,
+      "status": "normal"
     }
   ],
-  "total": 1018
+  "total": 1029
 }
